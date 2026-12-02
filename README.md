@@ -1,5 +1,9 @@
 # Trinket
-I made chocolate bar and cheese slice coaster!! But the main character here is theeee... JOKEBEAR KEYCAP FIDGET TOY!!!
+I made chocolate bar and cheese slice coaster!! But the main character here is theeee... JOKEBEAR KEYCAP FIDGET TOY!!! (made for trinket event)
+
+Look at the files here!
+[f3d files](CAD/f3d)
+[step files](CAD)
 
 This is the final design I made for 2 coaster
 ![Description of image](assets/cheese.png)
