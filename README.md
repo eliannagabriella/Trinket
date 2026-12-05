@@ -15,5 +15,6 @@ Last week I didnt have the time to finish the Jokebear, this is my progress on 2
 Form modeling was really hard for me, especially as a beginner in Fusion 360. I watched lots of tutorial and somehow still not getting the idea of how this modeling actually works. Until I found this [youtube video](https://youtu.be/cpH7vJGqnNA?si=I4hhbPF7Zbg2pXQ3) which helped me so muchmuchmuch! I just knew that we can extrude faces in form modeling and through that extrude I finally able to make the nose!! After many attempts, I finally understand how to model in form modeling :DD
 ![Description of image](assets/jbparts.png)
 ![Description of image](assets/jbassembly.png)
-Here is my hardwork of today for 8 hours YAY finally can print this in Shenzhen, reviewer kindly approve my main project pls.
+Here is my hardwork of today for 8 hours YAY finally can print this in Shenzhen.
 
+[jokebear-assembly](CAD/Jokebear-assembly.step) this assembly file is not supposed to be printed, [jokebear part](CAD/Jokebear%20part.step) this will be printed
